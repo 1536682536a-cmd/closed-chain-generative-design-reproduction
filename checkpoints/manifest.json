@@ -1,0 +1,342 @@
+{
+  "checkpoints/seed42/cvae_full.pt": {
+    "sha256": "501653d3326ef1c0a51cc1a32d9a30e85ab650eb33d7234b1c84ef56a1945b31",
+    "bytes": 12215391,
+    "archive": "main benchmark generator",
+    "seed": 42,
+    "family": "cvae",
+    "variant": "full"
+  },
+  "checkpoints/seed42/cvae_static.pt": {
+    "sha256": "9b9e68d909b4d161858261628c59f5090c2550ddce7f08b7278b04916f5882d0",
+    "bytes": 12215455,
+    "archive": "main benchmark generator",
+    "seed": 42,
+    "family": "cvae",
+    "variant": "static"
+  },
+  "checkpoints/seed42/ddim_full.pt": {
+    "sha256": "f0e6b771c924807bfe4f9a6cfd6a2ecd9f8999802c6aaa082ea91c604bc5041e",
+    "bytes": 12002423,
+    "archive": "main benchmark generator",
+    "seed": 42,
+    "family": "ddim",
+    "variant": "full"
+  },
+  "checkpoints/seed42/reg_full.pt": {
+    "sha256": "1defade1283d9015e10c7f196fd66fbe66f49c3cd2d69ea28a367df8e9b050f5",
+    "bytes": 12000503,
+    "archive": "main benchmark generator",
+    "seed": 42,
+    "family": "reg",
+    "variant": "full"
+  },
+  "checkpoints/seed42/cfm_full.pt": {
+    "sha256": "9cc7e9a105f59d94a9312b5207a643edbe44e249fed216bf074de926b03a7846",
+    "bytes": 12002423,
+    "archive": "inherited flow-matching generator actually used online",
+    "seed": 42,
+    "variant": "full"
+  },
+  "checkpoints/seed42/critic_full.pt": {
+    "sha256": "192ad61f40cc4b676c7dc03c64451da006a2410840638ea472b5761a48eb29b3",
+    "bytes": 10649407,
+    "archive": "pre-repair critic",
+    "seed": 42,
+    "family": "critic",
+    "variant": "full"
+  },
+  "checkpoints/seed42/cfm_static.pt": {
+    "sha256": "866befebc573dd294ed2879cc3af8113410b597376ecd7834fdf4fca5560d8cb",
+    "bytes": 7959346,
+    "archive": "inherited flow-matching generator actually used online",
+    "seed": 42,
+    "variant": "static"
+  },
+  "checkpoints/seed42/critic_static.pt": {
+    "sha256": "e7ed149e4292511fcd0b12caf48cb80fc2fd05a646ee70487e6d64ff936056e3",
+    "bytes": 10649407,
+    "archive": "pre-repair critic",
+    "seed": 42,
+    "family": "critic",
+    "variant": "static"
+  },
+  "checkpoints/seed1024/cvae_full.pt": {
+    "sha256": "41af8584548e3b5f7b09b056061925fb9d9044f2c9600d4b733fec532109996d",
+    "bytes": 12215391,
+    "archive": "main benchmark generator",
+    "seed": 1024,
+    "family": "cvae",
+    "variant": "full"
+  },
+  "checkpoints/seed1024/cvae_static.pt": {
+    "sha256": "f822f86057fce9c9dc8c7a06d8c0926bc1a7fa4f013f0f527bf5f24fe7d6db1c",
+    "bytes": 12215455,
+    "archive": "main benchmark generator",
+    "seed": 1024,
+    "family": "cvae",
+    "variant": "static"
+  },
+  "checkpoints/seed1024/ddim_full.pt": {
+    "sha256": "ec87e9daa3d6c20600551309714fcb6a63222865070876b36624f6dabc0f3f4a",
+    "bytes": 12002423,
+    "archive": "main benchmark generator",
+    "seed": 1024,
+    "family": "ddim",
+    "variant": "full"
+  },
+  "checkpoints/seed1024/reg_full.pt": {
+    "sha256": "ed8f87a133d7c6ea7aaffc053cf364cbc9a009fcb5411947e80b24f877804053",
+    "bytes": 12000503,
+    "archive": "main benchmark generator",
+    "seed": 1024,
+    "family": "reg",
+    "variant": "full"
+  },
+  "checkpoints/seed1024/cfm_full.pt": {
+    "sha256": "520f724fa089be41a99ac2fd1fa5b58fb9ad5d9c85ac4df56774f573e46ef236",
+    "bytes": 12002423,
+    "archive": "inherited flow-matching generator actually used online",
+    "seed": 1024,
+    "variant": "full"
+  },
+  "checkpoints/seed1024/critic_full.pt": {
+    "sha256": "e46418287710175257fedf47d4b60d292d22ab60ab1ab39413b25d649e2e2184",
+    "bytes": 10649407,
+    "archive": "pre-repair critic",
+    "seed": 1024,
+    "family": "critic",
+    "variant": "full"
+  },
+  "checkpoints/seed1024/cfm_static.pt": {
+    "sha256": "2e44cf282d9cf7c57b416c24389a2517b08c070da0d3fed22244bfedf167c51a",
+    "bytes": 7959346,
+    "archive": "inherited flow-matching generator actually used online",
+    "seed": 1024,
+    "variant": "static"
+  },
+  "checkpoints/seed1024/critic_static.pt": {
+    "sha256": "61cc0e54aa50d44f66f5ee4b7429209a16bb919f2752ac13601a27f97e3745ac",
+    "bytes": 10649407,
+    "archive": "pre-repair critic",
+    "seed": 1024,
+    "family": "critic",
+    "variant": "static"
+  },
+  "checkpoints/seed2025/cvae_full.pt": {
+    "sha256": "0d75a83958a72c7b94438e40f81bbdf768e7972c2ed74e05c7f6a26687cd2143",
+    "bytes": 12215391,
+    "archive": "main benchmark generator",
+    "seed": 2025,
+    "family": "cvae",
+    "variant": "full"
+  },
+  "checkpoints/seed2025/cvae_static.pt": {
+    "sha256": "443bb867abf943ab20f61e94117031a35b6671203455fe6c26cc1260bf074531",
+    "bytes": 12215455,
+    "archive": "main benchmark generator",
+    "seed": 2025,
+    "family": "cvae",
+    "variant": "static"
+  },
+  "checkpoints/seed2025/ddim_full.pt": {
+    "sha256": "134885029c96a8cfbcd5a5f071d5de6cc44ecf343d1e2fc46329b0066f08ec90",
+    "bytes": 12002423,
+    "archive": "main benchmark generator",
+    "seed": 2025,
+    "family": "ddim",
+    "variant": "full"
+  },
+  "checkpoints/seed2025/reg_full.pt": {
+    "sha256": "54fd9370c7aebbbf4a09ec61db1df820054a2c2c2d4c0b6f5737c843cb089f4c",
+    "bytes": 12000503,
+    "archive": "main benchmark generator",
+    "seed": 2025,
+    "family": "reg",
+    "variant": "full"
+  },
+  "checkpoints/seed2025/cfm_full.pt": {
+    "sha256": "6b004af7780bfabb04d2f500257d81729205db8028192ecb957a023f7a2de7c7",
+    "bytes": 12002423,
+    "archive": "inherited flow-matching generator actually used online",
+    "seed": 2025,
+    "variant": "full"
+  },
+  "checkpoints/seed2025/critic_full.pt": {
+    "sha256": "97ef471e2449f67af3d4e1bb9ba7376ea8c5580b851837569faac2d0a21e7174",
+    "bytes": 10649407,
+    "archive": "pre-repair critic",
+    "seed": 2025,
+    "family": "critic",
+    "variant": "full"
+  },
+  "checkpoints/seed2025/cfm_static.pt": {
+    "sha256": "63fa4682f5b6e00a7b3720a32665acdfc2282786a66397c2d2fd1a053e53a38b",
+    "bytes": 7959346,
+    "archive": "inherited flow-matching generator actually used online",
+    "seed": 2025,
+    "variant": "static"
+  },
+  "checkpoints/seed2025/critic_static.pt": {
+    "sha256": "05fb7c391897f592ac1cfb94865d251a436ee29fa9a00208c389b6382ba2fbed",
+    "bytes": 10649407,
+    "archive": "pre-repair critic",
+    "seed": 2025,
+    "family": "critic",
+    "variant": "static"
+  },
+  "checkpoints/reachability_weights.json": {
+    "sha256": "0560d5a24bcfed78bd1fd5f37cb0da65003fdf5bde2b7f5dcc78e4cb46cb58aa",
+    "bytes": 177075,
+    "archive": "frozen outcome-prediction experiment"
+  },
+  "checkpoints/frozen_policy.json": {
+    "sha256": "af1052b60928f0a70bbae8b39f8b2a6a6503b053752513bb75787942b9ab18f7",
+    "bytes": 778,
+    "archive": "frozen outcome-prediction experiment"
+  },
+  "checkpoints/seed42/critic_witness.pt": {
+    "sha256": "830ff7d66ba9693f3c2de8ca0eb8fdcfa1795ca11a84e59740a160b0424f971b",
+    "bytes": 10649407,
+    "archive": "pre-repair critic",
+    "seed": 42,
+    "family": "critic",
+    "variant": "witness"
+  },
+  "checkpoints/seed42/critic_prefix.pt": {
+    "sha256": "11de2abcb643c66b0e2630612b48e718209ff2e36bfd3bef99f5a48212f1e152",
+    "bytes": 10649407,
+    "archive": "pre-repair critic",
+    "seed": 42,
+    "family": "critic",
+    "variant": "prefix"
+  },
+  "checkpoints/seed42/cfm_ablation_witness.pt": {
+    "sha256": "f1af9ff77bf44cca7070ad5464f3f0c0c920016b5f112888715a0055eb5b5777",
+    "bytes": 12002423,
+    "archive": "repair-input diagnostic flow-matching generator",
+    "seed": 42,
+    "family": "cfm",
+    "variant": "witness"
+  },
+  "checkpoints/seed42/cfm_ablation_prefix.pt": {
+    "sha256": "7ec827940b2affec5ac3c181c51fb7b74973dadbadac4860867c5c5a35c7ea43",
+    "bytes": 12002423,
+    "archive": "repair-input diagnostic flow-matching generator",
+    "seed": 42,
+    "family": "cfm",
+    "variant": "prefix"
+  },
+  "checkpoints/seed42/cfm_ablation_static.pt": {
+    "sha256": "f7e8fd893e48551cfa1b73adfca575be5f6ff1e852920dc6ccc6534f75f57ace",
+    "bytes": 12002423,
+    "archive": "repair-input diagnostic flow-matching generator",
+    "seed": 42,
+    "family": "cfm",
+    "variant": "static"
+  },
+  "checkpoints/seed42/cfm_ablation_full.pt": {
+    "sha256": "cd9d0940e60ffdda353e1a8bf6d07132e3eb34676ae6f113eb18df341ac713a1",
+    "bytes": 12002423,
+    "archive": "repair-input diagnostic flow-matching generator",
+    "seed": 42,
+    "family": "cfm",
+    "variant": "full"
+  },
+  "checkpoints/seed1024/critic_witness.pt": {
+    "sha256": "84e9f542cc03decec7c041ec6d7265caacc37d80d13a358bab2ba661b2f2c87a",
+    "bytes": 10649407,
+    "archive": "pre-repair critic",
+    "seed": 1024,
+    "family": "critic",
+    "variant": "witness"
+  },
+  "checkpoints/seed1024/critic_prefix.pt": {
+    "sha256": "4eaa97b737f0c3b33d5347fadbbbe3fa1927887ad2df42b44fddc41b599fcc63",
+    "bytes": 10649407,
+    "archive": "pre-repair critic",
+    "seed": 1024,
+    "family": "critic",
+    "variant": "prefix"
+  },
+  "checkpoints/seed1024/cfm_ablation_witness.pt": {
+    "sha256": "d979c33647b9bf5f52da468cf3fb1b2c6365875813bd49cb25b1a06dbe9f2bee",
+    "bytes": 12002423,
+    "archive": "repair-input diagnostic flow-matching generator",
+    "seed": 1024,
+    "family": "cfm",
+    "variant": "witness"
+  },
+  "checkpoints/seed1024/cfm_ablation_prefix.pt": {
+    "sha256": "90ac348b348bc905ffdbf6b38d62b529d80ba76744bc34a254fc9dc6deeb9b52",
+    "bytes": 12002423,
+    "archive": "repair-input diagnostic flow-matching generator",
+    "seed": 1024,
+    "family": "cfm",
+    "variant": "prefix"
+  },
+  "checkpoints/seed1024/cfm_ablation_static.pt": {
+    "sha256": "ccdb09bf782694b15bc04741723b432ab908847d3d01582f2bc6f0d3de0c46b2",
+    "bytes": 12002423,
+    "archive": "repair-input diagnostic flow-matching generator",
+    "seed": 1024,
+    "family": "cfm",
+    "variant": "static"
+  },
+  "checkpoints/seed1024/cfm_ablation_full.pt": {
+    "sha256": "c6a5adb2c55f4f068416cadb8541fd5cea28be32e76b3878fb4154b775e8072b",
+    "bytes": 12002423,
+    "archive": "repair-input diagnostic flow-matching generator",
+    "seed": 1024,
+    "family": "cfm",
+    "variant": "full"
+  },
+  "checkpoints/seed2025/critic_witness.pt": {
+    "sha256": "7e6f1d4d21874d1c941da26282c92c5f98e118eed47f039bb78efa5654c3ae83",
+    "bytes": 10649407,
+    "archive": "pre-repair critic",
+    "seed": 2025,
+    "family": "critic",
+    "variant": "witness"
+  },
+  "checkpoints/seed2025/critic_prefix.pt": {
+    "sha256": "1ab5a308844f5aa571dfc2f5e464f16ed892fb234cdd22e28df3b0cac320adbd",
+    "bytes": 10649407,
+    "archive": "pre-repair critic",
+    "seed": 2025,
+    "family": "critic",
+    "variant": "prefix"
+  },
+  "checkpoints/seed2025/cfm_ablation_witness.pt": {
+    "sha256": "ffe46146775430d6c8ad5d5fce85d71aaeac9ac86fe957f31629571609f797a2",
+    "bytes": 12002423,
+    "archive": "repair-input diagnostic flow-matching generator",
+    "seed": 2025,
+    "family": "cfm",
+    "variant": "witness"
+  },
+  "checkpoints/seed2025/cfm_ablation_prefix.pt": {
+    "sha256": "9dd52e6944d516983975dad6282a2568af3ebad2c7b64e6c472bf4e2ee7d0bc6",
+    "bytes": 12002423,
+    "archive": "repair-input diagnostic flow-matching generator",
+    "seed": 2025,
+    "family": "cfm",
+    "variant": "prefix"
+  },
+  "checkpoints/seed2025/cfm_ablation_static.pt": {
+    "sha256": "c6baebfb245226bffea1df54daa11538acbe433ebfcbef97b7a50ce4f49b8ba5",
+    "bytes": 12002423,
+    "archive": "repair-input diagnostic flow-matching generator",
+    "seed": 2025,
+    "family": "cfm",
+    "variant": "static"
+  },
+  "checkpoints/seed2025/cfm_ablation_full.pt": {
+    "sha256": "0670c70890783faa23fa3432929904ba419cfc1b0645976094c8e54d3ecad85a",
+    "bytes": 12002423,
+    "archive": "repair-input diagnostic flow-matching generator",
+    "seed": 2025,
+    "family": "cfm",
+    "variant": "full"
+  }
+}

@@ -1,0 +1,627 @@
+{
+  "train_s": 27.68290209999759,
+  "curves": [
+    {
+      "epoch": 1,
+      "train_loss": 0.7824471306643987,
+      "validation": {
+        "n": 562,
+        "positives": 23,
+        "roc_auc": 0.5679599903202388,
+        "pr_auc": 0.054743873860064886,
+        "within_group_auc": null,
+        "informative_parents": 0,
+        "cluster_ci": null,
+        "temperature": 20.085407346851547,
+        "d33_sibling_order_auc": null
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.6098141476119819,
+      "validation": {
+        "n": 562,
+        "positives": 23,
+        "roc_auc": 0.6434217955957087,
+        "pr_auc": 0.07031307060250168,
+        "within_group_auc": null,
+        "informative_parents": 0,
+        "cluster_ci": null,
+        "temperature": 20.085419077244183,
+        "d33_sibling_order_auc": null
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.580180396767039,
+      "validation": {
+        "n": 562,
+        "positives": 23,
+        "roc_auc": 0.6540695329515205,
+        "pr_auc": 0.07922237929215084,
+        "within_group_auc": null,
+        "informative_parents": 0,
+        "cluster_ci": null,
+        "temperature": 20.085424419034574,
+        "d33_sibling_order_auc": null
+      }
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.5405191610518255,
+      "validation": {
+        "n": 562,
+        "positives": 23,
+        "roc_auc": 0.7002097281600387,
+        "pr_auc": 0.10870109139849109,
+        "within_group_auc": null,
+        "informative_parents": 0,
+        "cluster_ci": null,
+        "temperature": 6.0707868725500305,
+        "d33_sibling_order_auc": null
+      }
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.5173632184925833,
+      "validation": {
+        "n": 562,
+        "positives": 23,
+        "roc_auc": 0.7141243849318384,
+        "pr_auc": 0.1226219556359973,
+        "within_group_auc": null,
+        "informative_parents": 0,
+        "cluster_ci": null,
+        "temperature": 1.6657060174512917,
+        "d33_sibling_order_auc": null
+      }
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.4972776535310243,
+      "validation": {
+        "n": 562,
+        "positives": 23,
+        "roc_auc": 0.7424376865370654,
+        "pr_auc": 0.1502652358235974,
+        "within_group_auc": null,
+        "informative_parents": 0,
+        "cluster_ci": null,
+        "temperature": 1.6878320807417306,
+        "d33_sibling_order_auc": null
+      }
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.4775394038542321,
+      "validation": {
+        "n": 562,
+        "positives": 23,
+        "roc_auc": 0.756473340324272,
+        "pr_auc": 0.16816154964273286,
+        "within_group_auc": null,
+        "informative_parents": 0,
+        "cluster_ci": null,
+        "temperature": 1.2720313309639584,
+        "d33_sibling_order_auc": null
+      }
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.47204168023247467,
+      "validation": {
+        "n": 562,
+        "positives": 23,
+        "roc_auc": 0.7562313462934581,
+        "pr_auc": 0.17017222317758102,
+        "within_group_auc": null,
+        "informative_parents": 0,
+        "cluster_ci": null,
+        "temperature": 1.1671364212349404,
+        "d33_sibling_order_auc": null
+      }
+    }
+  ],
+  "updates": 1216,
+  "parameters": 2652446,
+  "stopping": "epoch_limit",
+  "metrics": {
+    "known": {
+      "all": {
+        "n": 3672,
+        "positives": 83,
+        "roc_auc": 0.789629960354094,
+        "pr_auc": 0.09419764330550484,
+        "within_group_auc": null,
+        "informative_parents": 0,
+        "cluster_ci": [
+          0.7515638479590568,
+          0.8322196601711822
+        ]
+      },
+      "H320": {
+        "n": 0,
+        "positives": 0,
+        "roc_auc": null,
+        "pr_auc": null,
+        "within_group_auc": null,
+        "informative_parents": 0,
+        "cluster_ci": null
+      },
+      "H260": {
+        "n": 0,
+        "positives": 0,
+        "roc_auc": null,
+        "pr_auc": null,
+        "within_group_auc": null,
+        "informative_parents": 0,
+        "cluster_ci": null
+      },
+      "early": {
+        "n": 3499,
+        "positives": 34,
+        "roc_auc": 0.7619811560988031,
+        "pr_auc": 0.05097956731209202,
+        "within_group_auc": null,
+        "informative_parents": 0,
+        "cluster_ci": [
+          0.70117028475819,
+          0.8132600023842409
+        ]
+      },
+      "late": {
+        "n": 59,
+        "positives": 43,
+        "roc_auc": 0.7616279069767442,
+        "pr_auc": 0.8733199029134349,
+        "within_group_auc": null,
+        "informative_parents": 0,
+        "cluster_ci": [
+          0.6613796229874064,
+          0.9320436507936507
+        ]
+      }
+    },
+    "known_nonzero": {
+      "all": {
+        "n": 562,
+        "positives": 23,
+        "roc_auc": 0.756473340324272,
+        "pr_auc": 0.16816154964273286,
+        "within_group_auc": null,
+        "informative_parents": 0,
+        "cluster_ci": [
+          0.6332229814992628,
+          0.8618978469409625
+        ]
+      },
+      "H320": {
+        "n": 0,
+        "positives": 0,
+        "roc_auc": null,
+        "pr_auc": null,
+        "within_group_auc": null,
+        "informative_parents": 0,
+        "cluster_ci": null
+      },
+      "H260": {
+        "n": 0,
+        "positives": 0,
+        "roc_auc": null,
+        "pr_auc": null,
+        "within_group_auc": null,
+        "informative_parents": 0,
+        "cluster_ci": null
+      },
+      "early": {
+        "n": 544,
+        "positives": 17,
+        "roc_auc": 0.6988503181158612,
+        "pr_auc": 0.08179731420520303,
+        "within_group_auc": null,
+        "informative_parents": 0,
+        "cluster_ci": [
+          0.5131775992853238,
+          0.838219381143794
+        ]
+      },
+      "late": {
+        "n": 5,
+        "positives": 3,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "within_group_auc": null,
+        "informative_parents": 0,
+        "cluster_ci": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "held_out_nonzero": {
+      "all": {
+        "n": 503,
+        "positives": 22,
+        "roc_auc": 0.7173974673974673,
+        "pr_auc": 0.10225423520823734,
+        "within_group_auc": null,
+        "informative_parents": 0,
+        "cluster_ci": [
+          0.6448967307150901,
+          0.7676462249991661
+        ]
+      },
+      "H320": {
+        "n": 151,
+        "positives": 13,
+        "roc_auc": 0.7260312151616499,
+        "pr_auc": 0.22265804251600985,
+        "within_group_auc": null,
+        "informative_parents": 0,
+        "cluster_ci": [
+          0.5888206558485464,
+          0.8272314814814813
+        ]
+      },
+      "H260": {
+        "n": 0,
+        "positives": 0,
+        "roc_auc": null,
+        "pr_auc": null,
+        "within_group_auc": null,
+        "informative_parents": 0,
+        "cluster_ci": null
+      },
+      "early": {
+        "n": 484,
+        "positives": 16,
+        "roc_auc": 0.7166800213675214,
+        "pr_auc": 0.07810148368579277,
+        "within_group_auc": null,
+        "informative_parents": 0,
+        "cluster_ci": [
+          0.637471112685104,
+          0.8221252887478778
+        ]
+      },
+      "late": {
+        "n": 2,
+        "positives": 2,
+        "roc_auc": null,
+        "pr_auc": 1.0,
+        "within_group_auc": null,
+        "informative_parents": 0,
+        "cluster_ci": null
+      }
+    },
+    "B2_archived_cfm": {
+      "all": {
+        "n": 482,
+        "positives": 15,
+        "roc_auc": 0.615203426124197,
+        "pr_auc": 0.06143918456998701,
+        "within_group_auc": 0.5793650793650794,
+        "informative_parents": 6,
+        "cluster_ci": [
+          0.2750616221053239,
+          0.7911467696629212
+        ]
+      },
+      "H320": {
+        "n": 168,
+        "positives": 2,
+        "roc_auc": 0.23493975903614459,
+        "pr_auc": 0.011551055056997332,
+        "within_group_auc": 0.4230769230769231,
+        "informative_parents": 1,
+        "cluster_ci": [
+          0.07763975155279502,
+          0.4463276836158192
+        ]
+      },
+      "H260": {
+        "n": 0,
+        "positives": 0,
+        "roc_auc": null,
+        "pr_auc": null,
+        "within_group_auc": null,
+        "informative_parents": 0,
+        "cluster_ci": null
+      },
+      "early": {
+        "n": 137,
+        "positives": 0,
+        "roc_auc": null,
+        "pr_auc": null,
+        "within_group_auc": null,
+        "informative_parents": 0,
+        "cluster_ci": null
+      },
+      "late": {
+        "n": 199,
+        "positives": 11,
+        "roc_auc": 0.715183752417795,
+        "pr_auc": 0.16991328067938158,
+        "within_group_auc": 0.6843711843711843,
+        "informative_parents": 3,
+        "cluster_ci": [
+          0.2553418803418803,
+          0.9937934410181107
+        ]
+      },
+      "ranking_head": {
+        "n": 482,
+        "positives": 15,
+        "roc_auc": 0.19821556031406137,
+        "pr_auc": 0.019578177731645236,
+        "within_group_auc": 0.6769230769230768,
+        "informative_parents": 6,
+        "cluster_ci": null
+      },
+      "progress_head": {
+        "n": 482,
+        "positives": 15,
+        "roc_auc": 0.1900785153461813,
+        "pr_auc": 0.019848434372919364,
+        "within_group_auc": 0.6677045177045177,
+        "informative_parents": 6,
+        "cluster_ci": null
+      },
+      "combined_head": {
+        "n": 482,
+        "positives": 15,
+        "roc_auc": 0.5405424696645253,
+        "pr_auc": 0.038000510475973345,
+        "within_group_auc": 0.6005952380952381,
+        "informative_parents": 6,
+        "cluster_ci": null
+      }
+    },
+    "B2_ddim": {
+      "all": {
+        "n": 497,
+        "positives": 19,
+        "roc_auc": 0.4372935476767232,
+        "pr_auc": 0.034079265064145776,
+        "within_group_auc": 0.525987554112554,
+        "informative_parents": 8,
+        "cluster_ci": [
+          0.22891133471553265,
+          0.6138647883124628
+        ]
+      },
+      "H320": {
+        "n": 138,
+        "positives": 1,
+        "roc_auc": 0.49635036496350365,
+        "pr_auc": 0.014285714285714285,
+        "within_group_auc": 1.0,
+        "informative_parents": 1,
+        "cluster_ci": [
+          0.21866825955734406,
+          0.7790633608815426
+        ]
+      },
+      "H260": {
+        "n": 0,
+        "positives": 0,
+        "roc_auc": null,
+        "pr_auc": null,
+        "within_group_auc": null,
+        "informative_parents": 0,
+        "cluster_ci": null
+      },
+      "early": {
+        "n": 149,
+        "positives": 0,
+        "roc_auc": null,
+        "pr_auc": null,
+        "within_group_auc": null,
+        "informative_parents": 0,
+        "cluster_ci": null
+      },
+      "late": {
+        "n": 233,
+        "positives": 17,
+        "roc_auc": 0.45751633986928103,
+        "pr_auc": 0.07628276257241626,
+        "within_group_auc": 0.5603123067408781,
+        "informative_parents": 7,
+        "cluster_ci": [
+          0.2322863830163941,
+          0.6829191621934168
+        ]
+      },
+      "ranking_head": {
+        "n": 497,
+        "positives": 19,
+        "roc_auc": 0.19857960801585553,
+        "pr_auc": 0.024405279028053187,
+        "within_group_auc": 0.45058621933621934,
+        "informative_parents": 8,
+        "cluster_ci": null
+      },
+      "progress_head": {
+        "n": 497,
+        "positives": 19,
+        "roc_auc": 0.15547236291565733,
+        "pr_auc": 0.022906844866965165,
+        "within_group_auc": 0.4773629148629149,
+        "informative_parents": 8,
+        "cluster_ci": null
+      },
+      "combined_head": {
+        "n": 497,
+        "positives": 19,
+        "roc_auc": 0.3888460691477648,
+        "pr_auc": 0.031144876577653642,
+        "within_group_auc": 0.5184208152958153,
+        "informative_parents": 8,
+        "cluster_ci": null
+      }
+    },
+    "B2_cvae": {
+      "all": {
+        "n": 447,
+        "positives": 15,
+        "roc_auc": 0.4195216049382716,
+        "pr_auc": 0.028359850702263746,
+        "within_group_auc": 0.7283721180780005,
+        "informative_parents": 6,
+        "cluster_ci": [
+          0.23419673472568578,
+          0.6679263701146049
+        ]
+      },
+      "H320": {
+        "n": 145,
+        "positives": 3,
+        "roc_auc": 0.6948356807511737,
+        "pr_auc": 0.04294489611562782,
+        "within_group_auc": 0.6470588235294118,
+        "informative_parents": 1,
+        "cluster_ci": [
+          0.5451234567901234,
+          0.8309626436781609
+        ]
+      },
+      "H260": {
+        "n": 0,
+        "positives": 0,
+        "roc_auc": null,
+        "pr_auc": null,
+        "within_group_auc": null,
+        "informative_parents": 0,
+        "cluster_ci": null
+      },
+      "early": {
+        "n": 106,
+        "positives": 0,
+        "roc_auc": null,
+        "pr_auc": null,
+        "within_group_auc": null,
+        "informative_parents": 0,
+        "cluster_ci": null
+      },
+      "late": {
+        "n": 208,
+        "positives": 11,
+        "roc_auc": 0.5108444854637748,
+        "pr_auc": 0.05718712179879648,
+        "within_group_auc": 0.7240465416936005,
+        "informative_parents": 5,
+        "cluster_ci": [
+          0.3659709115895557,
+          0.8085499580288369
+        ]
+      },
+      "ranking_head": {
+        "n": 447,
+        "positives": 15,
+        "roc_auc": 0.2439814814814815,
+        "pr_auc": 0.021975330612540922,
+        "within_group_auc": 0.4116928822811176,
+        "informative_parents": 6,
+        "cluster_ci": null
+      },
+      "progress_head": {
+        "n": 447,
+        "positives": 15,
+        "roc_auc": 0.19452160493827161,
+        "pr_auc": 0.022055895202073683,
+        "within_group_auc": 0.5948307207498383,
+        "informative_parents": 6,
+        "cluster_ci": null
+      },
+      "combined_head": {
+        "n": 447,
+        "positives": 15,
+        "roc_auc": 0.38094135802469137,
+        "pr_auc": 0.026818325933953797,
+        "within_group_auc": 0.6828303436759319,
+        "informative_parents": 6,
+        "cluster_ci": null
+      }
+    },
+    "B2_reg": {
+      "all": {
+        "n": 213,
+        "positives": 10,
+        "roc_auc": 0.7130541871921182,
+        "pr_auc": 0.1418426723805037,
+        "within_group_auc": 0.7111111111111111,
+        "informative_parents": 6,
+        "cluster_ci": [
+          0.27946580858434,
+          0.8832316363224217
+        ]
+      },
+      "H320": {
+        "n": 62,
+        "positives": 0,
+        "roc_auc": null,
+        "pr_auc": null,
+        "within_group_auc": null,
+        "informative_parents": 0,
+        "cluster_ci": null
+      },
+      "H260": {
+        "n": 0,
+        "positives": 0,
+        "roc_auc": null,
+        "pr_auc": null,
+        "within_group_auc": null,
+        "informative_parents": 0,
+        "cluster_ci": null
+      },
+      "early": {
+        "n": 60,
+        "positives": 0,
+        "roc_auc": null,
+        "pr_auc": null,
+        "within_group_auc": null,
+        "informative_parents": 0,
+        "cluster_ci": null
+      },
+      "late": {
+        "n": 87,
+        "positives": 5,
+        "roc_auc": 0.6926829268292682,
+        "pr_auc": 0.13363712115642118,
+        "within_group_auc": 0.8875,
+        "informative_parents": 4,
+        "cluster_ci": [
+          0.4551414647353459,
+          0.9474683544303797
+        ]
+      },
+      "ranking_head": {
+        "n": 213,
+        "positives": 10,
+        "roc_auc": 0.3100985221674877,
+        "pr_auc": 0.03475458954790571,
+        "within_group_auc": 0.5916666666666667,
+        "informative_parents": 6,
+        "cluster_ci": null
+      },
+      "progress_head": {
+        "n": 213,
+        "positives": 10,
+        "roc_auc": 0.11305418719211822,
+        "pr_auc": 0.02925075316307966,
+        "within_group_auc": 0.6729166666666666,
+        "informative_parents": 6,
+        "cluster_ci": null
+      },
+      "combined_head": {
+        "n": 213,
+        "positives": 10,
+        "roc_auc": 0.6623152709359605,
+        "pr_auc": 0.0914914322354706,
+        "within_group_auc": 0.7374999999999999,
+        "informative_parents": 6,
+        "cluster_ci": null
+      }
+    }
+  }
+}

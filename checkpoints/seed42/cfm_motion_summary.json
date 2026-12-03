@@ -1,0 +1,15 @@
+{
+  "run": "219d7e9a2b5625a09a68efe745e549e3be4898dd2929eb1f533921b92bcca354",
+  "complete": true,
+  "seed": 42,
+  "motion": true,
+  "guide_direct": 354,
+  "guide_repair": 6416,
+  "calibration_direct": 93,
+  "calibration_repair": 1714,
+  "critic_train": 17524,
+  "critic_val": 4577,
+  "critic_pairs": 8394,
+  "critic_calibration_pairs": 2224,
+  "cad_calls": 0
+}

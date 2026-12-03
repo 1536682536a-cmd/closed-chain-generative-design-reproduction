@@ -1,0 +1,130 @@
+[
+  {
+    "epoch": 1,
+    "flow_loss": 1.3878732101241154,
+    "flow_validation": {
+      "direct": 1.495009183883667,
+      "repair": 1.2173612172016601
+    },
+    "rank_loss": 0.8385501710528677,
+    "rank_validation": {
+      "qualification_auc": 0.9340667438564998,
+      "sibling_order_auc": 0.89568345323741,
+      "qualified_count": 1871,
+      "temperature": 0.9798704067673241,
+      "calibrated_brier": 0.07148700032595184
+    }
+  },
+  {
+    "epoch": 2,
+    "flow_loss": 1.2301105492150606,
+    "flow_validation": {
+      "direct": 1.3527394533157349,
+      "repair": 1.146989942848891
+    },
+    "rank_loss": 0.6178083189509131,
+    "rank_validation": {
+      "qualification_auc": 0.9455023355101437,
+      "sibling_order_auc": 0.8961330935251799,
+      "qualified_count": 1871,
+      "temperature": 1.0089889769404732,
+      "calibrated_brier": 0.06629637843104223
+    }
+  },
+  {
+    "epoch": 3,
+    "flow_loss": 1.170150708796373,
+    "flow_validation": {
+      "direct": 1.3260012865066528,
+      "repair": 1.1190499917211723
+    },
+    "rank_loss": 0.5824828214774077,
+    "rank_validation": {
+      "qualification_auc": 0.9469307401548153,
+      "sibling_order_auc": 0.8911870503597122,
+      "qualified_count": 1871,
+      "temperature": 1.0044812754671602,
+      "calibrated_brier": 0.06375291145872793
+    }
+  },
+  {
+    "epoch": 4,
+    "flow_loss": 1.1509131976027986,
+    "flow_validation": {
+      "direct": 1.3088771104812622,
+      "repair": 1.0944510979301871
+    },
+    "rank_loss": 0.5703831655396656,
+    "rank_validation": {
+      "qualification_auc": 0.9489233946246314,
+      "sibling_order_auc": 0.8961330935251799,
+      "qualified_count": 1871,
+      "temperature": 1.0228499472663606,
+      "calibrated_brier": 0.06286514889040412
+    }
+  },
+  {
+    "epoch": 5,
+    "flow_loss": 1.1221682598341758,
+    "flow_validation": {
+      "direct": 1.2857167720794678,
+      "repair": 1.069321937711264
+    },
+    "rank_loss": 0.5363251084292476,
+    "rank_validation": {
+      "qualification_auc": 0.9505540209226577,
+      "sibling_order_auc": 0.8952338129496403,
+      "qualified_count": 1871,
+      "temperature": 1.0258587232096896,
+      "calibrated_brier": 0.062046729558402444
+    }
+  },
+  {
+    "epoch": 6,
+    "flow_loss": 1.0854539675499075,
+    "flow_validation": {
+      "direct": 1.2552801370620728,
+      "repair": 1.0415891289293697
+    },
+    "rank_loss": 0.5232018682767045,
+    "rank_validation": {
+      "qualification_auc": 0.951501292269199,
+      "sibling_order_auc": 0.8938848920863309,
+      "qualified_count": 1871,
+      "temperature": 1.0145868850340167,
+      "calibrated_brier": 0.061303473990563795
+    }
+  },
+  {
+    "epoch": 7,
+    "flow_loss": 1.048373895794598,
+    "flow_validation": {
+      "direct": 1.2352412939071655,
+      "repair": 1.0175310221686524
+    },
+    "rank_loss": 0.5217462383549322,
+    "rank_validation": {
+      "qualification_auc": 0.9518399706949977,
+      "sibling_order_auc": 0.8952338129496403,
+      "qualified_count": 1871,
+      "temperature": 1.0124408279257222,
+      "calibrated_brier": 0.06083673294483446
+    }
+  },
+  {
+    "epoch": 8,
+    "flow_loss": 1.042649625842251,
+    "flow_validation": {
+      "direct": 1.219408392906189,
+      "repair": 1.0018644353750845
+    },
+    "rank_loss": 0.5100090817802332,
+    "rank_validation": {
+      "qualification_auc": 0.95199206537072,
+      "sibling_order_auc": 0.8961330935251799,
+      "qualified_count": 1871,
+      "temperature": 1.0208629039435202,
+      "calibrated_brier": 0.06062927657369036
+    }
+  }
+]

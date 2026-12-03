@@ -1,0 +1,87 @@
+{
+  "task": {
+    "aircraft": {
+      "LG": 108,
+      "LW": 36,
+      "H": 320,
+      "lower_normal_level": -155,
+      "r": -0.01
+    },
+    "target_fold_angle_deg": 140,
+    "angle_convention": "WING_ROTATION_FROM_DEPLOYED_V1",
+    "ordinary_clearance_mm": 0.0,
+    "sampling": {
+      "step_deg": 0.25,
+      "startup_angles_deg": [
+        0.01,
+        0.1,
+        0.5
+      ],
+      "tolerance_mm": 1e-08,
+      "closure_tolerance_mm": 1e-06,
+      "singularity_floor": 1e-06
+    },
+    "cut_bounds": {
+      "x0_mm": [
+        -12,
+        0
+      ],
+      "s": [
+        0.075,
+        0.075
+      ]
+    },
+    "installation_center_zones": {
+      "G": [
+        [
+          -108,
+          -2.8707870787078775
+        ],
+        [
+          36,
+          -5.751075107510758
+        ],
+        [
+          36,
+          314.3129312931293
+        ],
+        [
+          -108,
+          317.1932193219322
+        ]
+      ],
+      "W": [
+        [
+          -108,
+          -2.8707870787078775
+        ],
+        [
+          36,
+          -5.751075107510758
+        ],
+        [
+          36,
+          314.3129312931293
+        ],
+        [
+          -108,
+          317.1932193219322
+        ]
+      ]
+    },
+    "schema": "folding-wing-geometric-opening-task/v38",
+    "model_profile": "POINT_LINE_ZERO_CONTOUR_GEOMETRIC_OPENING_V38",
+    "task_id": "geometric_v38_test_cavity320",
+    "rod_rod_policy": "PROJECTION_INTERSECTION_CONTACT_OVERLAP_ALLOWED",
+    "rod_contour_policy": "STRICT_NONCONTACT_NO_PRESCRIBED_MARGIN",
+    "seam_policy": "GEOMETRIC_SEPARATION_AFTER_DEPLOYED_NO_AMOUNT",
+    "contour_extension": {
+      "type": "ZERO_THICKNESS_BOUNDARY_RAYS",
+      "G_outward_x_sign": -1,
+      "W_outward_local_x_sign": 1
+    },
+    "contour_reference": "NOMINAL_CAVITY_BOUNDARY_FROM_AIRCRAFT_NORMAL_LEVELS",
+    "rod_shape": "STRAIGHT_JOINT_SEGMENTS",
+    "joint_model": "POINT"
+  }
+}

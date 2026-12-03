@@ -1,0 +1,51 @@
+{
+  "policy": {
+    "prior_scale": 0.45,
+    "repair_fraction": 1.0,
+    "max_guide_step": 1.0,
+    "max_flow_repair_ratio": 0.4,
+    "min_action_gain": 0.0
+  },
+  "backbone": {
+    "selected": "cvae",
+    "rule": [
+      "intersection",
+      "time",
+      "evaluation",
+      "fixed listing order"
+    ],
+    "scores": {
+      "cfm": {
+        "intersection": 27,
+        "time": 27,
+        "evaluation": 56
+      },
+      "ddim": {
+        "intersection": 26,
+        "time": 26,
+        "evaluation": 48
+      },
+      "cvae": {
+        "intersection": 32,
+        "time": 32,
+        "evaluation": 41
+      },
+      "reg": {
+        "intersection": 30,
+        "time": 30,
+        "evaluation": 43
+      }
+    }
+  },
+  "seeds": [
+    42,
+    1024,
+    2025
+  ],
+  "wall_seconds": 300,
+  "coarse_evaluations": 500,
+  "dense_step_deg": 0.25,
+  "coarse_step_deg": 2.0,
+  "closure_limit_mm": 1e-12,
+  "audit_timeout_s": 90.0
+}

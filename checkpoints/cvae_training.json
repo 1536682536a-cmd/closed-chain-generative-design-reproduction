@@ -1,0 +1,104 @@
+{
+  "signature": "9b92a72f5c9ac1c5632dc166071d48e31ef66cde64f6c44f209e456d1db0484b",
+  "candidates": [
+    {
+      "family": "cvae",
+      "variant": "full",
+      "seed": 42,
+      "hyperparameters": {
+        "lr": 0.0002,
+        "latent": 12,
+        "beta": 0.003
+      },
+      "train_s": 6.361751700000241,
+      "updates": 201,
+      "validation": 0.5399013280040688,
+      "parameters": 3037818,
+      "stopping": "epoch_limit",
+      "curves": [
+        {
+          "epoch": 1,
+          "loss": 0.43883141030126543,
+          "validation": {
+            "direct": 0.651910525560379,
+            "repair": 0.4845101038614909
+          },
+          "mean_energy_score": 0.568210314710935,
+          "lr": 0.0002
+        },
+        {
+          "epoch": 2,
+          "loss": 0.3759481795688174,
+          "validation": {
+            "direct": 0.624005921681722,
+            "repair": 0.4589845667748402
+          },
+          "mean_energy_score": 0.5414952442282811,
+          "lr": 0.0002
+        },
+        {
+          "epoch": 3,
+          "loss": 0.34140532497149795,
+          "validation": {
+            "direct": 0.6635339273346795,
+            "repair": 0.4162687286734581
+          },
+          "mean_energy_score": 0.5399013280040688,
+          "lr": 0.0002
+        }
+      ]
+    },
+    {
+      "family": "cvae",
+      "variant": "full",
+      "seed": 42,
+      "hyperparameters": {
+        "lr": 0.0002,
+        "latent": 24,
+        "beta": 0.01
+      },
+      "train_s": 6.219730200000413,
+      "updates": 201,
+      "validation": 0.5371167250132809,
+      "parameters": 3042810,
+      "stopping": "epoch_limit",
+      "curves": [
+        {
+          "epoch": 1,
+          "loss": 0.4394627711666164,
+          "validation": {
+            "direct": 0.6540545125802358,
+            "repair": 0.48371827757606906
+          },
+          "mean_energy_score": 0.5688863950781524,
+          "lr": 0.0002
+        },
+        {
+          "epoch": 2,
+          "loss": 0.3766738816873351,
+          "validation": {
+            "direct": 0.6508349915345509,
+            "repair": 0.4649201688201477
+          },
+          "mean_energy_score": 0.5578775801773493,
+          "lr": 0.0002
+        },
+        {
+          "epoch": 3,
+          "loss": 0.3502219715225163,
+          "validation": {
+            "direct": 0.6416915833950043,
+            "repair": 0.4325418666315575
+          },
+          "mean_energy_score": 0.5371167250132809,
+          "lr": 0.0002
+        }
+      ]
+    }
+  ],
+  "chosen": {
+    "lr": 0.0002,
+    "latent": 24,
+    "beta": 0.01
+  }
+}

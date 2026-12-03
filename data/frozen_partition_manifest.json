@@ -1,0 +1,96 @@
+{
+  "protocol": "lineage-isolated-partition/1",
+  "division": {
+    "standard_sha256": "7af4566d13aa27f2468ea51c72d63529716c66945524cdec80e224c564555a92",
+    "candidate_pool_sha256": "b35321d5bc6b937b3589d701444d277be6b02d8fd1d53d9ddec4120330b16005",
+    "test_tasks": [
+      [
+        120,
+        320
+      ],
+      [
+        140,
+        260
+      ],
+      [
+        150,
+        260
+      ],
+      [
+        150,
+        320
+      ]
+    ],
+    "validation_task": [
+      135,
+      300
+    ],
+    "test_topologies": [
+      "0c3eb9ad258f1ce726c6b53b2d6520894fd85dda59e2f3f916c1ba4630f5d5a8",
+      "17e3c9e6d7a206010da807a53bfe801a3bc61f0f678aba7acab15a99ca4c210e",
+      "1b669f7a9cc1ace27976164f02872829484f77cc16184fbc57a5ad475b32d937",
+      "2abc9516f61344132d05482a60d83c826d2f6f583f3abb773eaaead52297c78d",
+      "433d33f54ae7fffcdbe3f485636e6a54a94a74a0e371f76743d28efd8ed6a3c0",
+      "4d802044cb791a310b6526a6b74c6ceb1dc961abce9ea31b267a5783e77217af",
+      "5c5f743a8f6164247deadccab9a9a7b30e37133fc2861c5d0143ad89556e59e9",
+      "6edba488e2e668fc8675ce828d640f3540cfc51e5325298ee3cf8984d713b85a",
+      "7465f272e848981d347adcf46703eab6c13fdc6936fbe267c3171e17f0cc29a9",
+      "8b9384d869f0b689ddbea6e070439d314985f14d80baa84d974d04306a582995",
+      "bb7344ca10f8ce749372ed50902a56bec82d7b6ced916e596365a1d18c8e653e",
+      "bb9b48279206979485ae5e34fc43ad2eb6709195ce61e2171a8c9ecca5219bfe",
+      "bc74c3d437ebf9e21effd563c7908fd448bd90095d3f2b71c03447f121c69b50",
+      "d6204ff936db9f2a7a701927f76ca9d6273e1d1492aeecd8b6311e459f4291f6",
+      "db9a1b361fd7f0a88a1af286ec0c967629add26ed0a1141650259b44781b0dbb",
+      "e4c3c127e63548db86d1995eb683582597bfcac7a1d766d549a6ccc39fc3e9a4",
+      "e71e4f0b77388e4a3ccc5ca909067dae227cf0639d0bc86bc8d3da7ab7a40673"
+    ],
+    "validation_archive_roles": [
+      "870b061fd6b6d6705149c89b57c1c7bb345151538fe90e38b6bd0645149101f0",
+      "92dfdae337b0b798c81f58024eb9aa7ebaff952a3e534029eca8e39f42ec2dba"
+    ],
+    "solved_topology_count_by_body_count": {
+      "8": 90,
+      "6": 4,
+      "4": 1
+    },
+    "test_topology_count_by_body_count": {
+      "8": 16,
+      "6": 1
+    }
+  },
+  "statistics": {
+    "train": {
+      "False": 21700,
+      "standard": 4551,
+      "informative": 26412,
+      "None": 7465,
+      "True": 456,
+      "positive_refinement": 237,
+      "multitask": 24664,
+      "positive_prefix": 74,
+      "positive_initial": 145,
+      "transfer": 406
+    },
+    "validation": {
+      "False": 3050,
+      "multitask": 4191,
+      "informative": 3652,
+      "None": 1108,
+      "True": 45,
+      "positive_initial": 7,
+      "positive_prefix": 15,
+      "positive_refinement": 23,
+      "transfer": 12
+    },
+    "test": {
+      "None": 1280,
+      "standard": 574,
+      "informative": 4196,
+      "False": 3452,
+      "True": 44,
+      "positive_refinement": 30,
+      "multitask": 4202,
+      "positive_prefix": 14
+    }
+  }
+}
